@@ -1,6 +1,12 @@
 Future release (next version)
 =====
 
+Board Support:
+- Waveshare ESP32-S3-Touch-LCD-3.5: the power button in the drawer switches the board off, and PWR starts it again. Before, only RESET could wake it.
+
+Frameworks:
+- The power button in the drawer runs the board's `power_off()` before deep sleep. It was skipped, so the PWR button of the Waveshare ESP32-S3-Touch-LCD-1.54 could not wake it.
+
 0.25.0
 ======
 
